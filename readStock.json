@@ -1,0 +1,45 @@
+[
+    {
+        "no.": "8972",
+        "name": "KDX不動産",
+        "dividendMonth": [
+            "4月",
+            "10月"
+        ],
+        "dividedIncome": "4105",
+        "investmentType": "総合型",
+        "investmentAreas": "全国主要都市",
+        "TargetStockPrice": "152,788",
+        "analystForecast": "buy",
+        "personalPrediction": "sell"
+    },
+    {
+        "no.": "8953",
+        "name": "都市ファンド",
+        "dividendMonth": [
+            "2月",
+            "8月"
+        ],
+        "dividedIncome": "2770",
+        "investmentType": "総合型",
+        "investmentAreas": "全国主要都市(関東と近畿)",
+        "TargetStockPrice": "104,190",
+        "analystForecast": "buy",
+        "personalPrediction": "sell"
+    },
+    {
+        "no.": "3468",
+        "name": "スターアジア",
+        "dividendMonth": [
+            "1月",
+            "12月"
+        ],
+        "dividedIncome": "1644",
+        "investmentType": "総合型",
+        "investmentAreas": "全国主要都市(ほぼ東京)",
+        "TargetStockPrice": "59,656",
+        "analystForecast": "buy",
+        "personalPrediction": "sell"
+    },
+
+]
